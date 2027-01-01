@@ -3,7 +3,7 @@
 # Build stage: compiles runcard-server in release mode. The registry and the
 # target directory are BuildKit cache mounts, so a code change does not
 # rebuild the dependencies.
-FROM rust:1.99-bookworm AS build
+FROM rust:1.101-bookworm AS build
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
 COPY src ./src
