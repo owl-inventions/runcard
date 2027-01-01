@@ -15,7 +15,7 @@ path = "src/bin/server.rs"
 gpx = "0.10"
 time = { version = "0.3", features = ["formatting", "parsing", "macros"] }
 resvg = "0.49"
-usvg = "0.49"
+usvg = "0.51"
 tiny-skia = "0.12"
 fontdb = "0.24"
 skrifa = "0.44"
